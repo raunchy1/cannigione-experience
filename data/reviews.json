@@ -1,0 +1,44 @@
+[
+  {
+    "name": "emadiru",
+    "stars": 5,
+    "text": "Una giornata fantastica, trasportati in un paradiso subito prossimo all'altro. Natale una guida insostituibile e la barca di una comodità ineguagliabile.",
+    "date": "ago 2021",
+    "location": "Arzachena, Italia"
+  },
+  {
+    "name": "marcy moriconi",
+    "stars": 5,
+    "text": "Esperienza indimenticabile nell'arcipelago di La Maddalena. Professionalità e disponibilità eccezionali.",
+    "date": "estate 2022",
+    "location": "Italia"
+  },
+  {
+    "name": "Cliente Google",
+    "stars": 5,
+    "text": "Giornata perfetta tra le isole dell'arcipelago. Skipper esperto e gentilissimo, barca moderna e confortevole. Lo rifaremo sicuramente!",
+    "date": "luglio 2023",
+    "location": "Italia"
+  },
+  {
+    "name": "Andrea M.",
+    "stars": 5,
+    "text": "Consiglio vivamente Cannigionexperience a tutti. Organizzazione impeccabile dalla partenza con la courtesy car fino al rientro. Acque cristalline e calette da sogno.",
+    "date": "agosto 2023",
+    "location": "Milano, Italia"
+  },
+  {
+    "name": "Sophie L.",
+    "stars": 5,
+    "text": "Best boat experience in Sardinia! Natale was an amazing skipper, showing us hidden coves we would never have found on our own. Absolutely magical day.",
+    "date": "settembre 2023",
+    "location": "France"
+  },
+  {
+    "name": "Marco e Laura",
+    "stars": 5,
+    "text": "Abbiamo festeggiato il nostro anniversario a bordo — un giorno che non dimenticheremo mai. L'acqua turchese di Cala Coticcio è qualcosa di irreale.",
+    "date": "giugno 2023",
+    "location": "Roma, Italia"
+  }
+]
