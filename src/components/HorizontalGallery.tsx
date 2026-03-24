@@ -3,6 +3,7 @@
 import { useRef, useEffect, useState } from "react";
 import Image from "next/image";
 import DestinationModal from "@/components/DestinationModal";
+import { useLanguage } from "@/lib/LanguageContext";
 
 interface Destination {
   name: string;
@@ -12,6 +13,7 @@ interface Destination {
 }
 
 export default function HorizontalGallery({ destinations }: { destinations: Destination[] }) {
+  const { t, lang } = useLanguage();
   const containerRef = useRef<HTMLDivElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
   const [selectedDest, setSelectedDest] = useState<string | null>(null);
@@ -68,7 +70,7 @@ export default function HorizontalGallery({ destinations }: { destinations: Dest
       <section ref={containerRef} className="relative bg-cool-white" style={{ overflow: "hidden" }}>
         <div className="absolute top-10 left-8 lg:left-20 z-10">
           <p className="text-[11px] font-[Jost] font-semibold tracking-[0.3em] uppercase text-sky">
-            DESTINAZIONI &middot; SCROLL &rarr;
+            {lang === 'it' ? 'DESTINAZIONI' : 'DESTINATIONS'} &middot; SCROLL &rarr;
           </p>
         </div>
 
@@ -79,7 +81,7 @@ export default function HorizontalGallery({ destinations }: { destinations: Dest
         >
           {destinations.map((dest, i) => (
             <div
-              key={dest.name}
+              key={dest.key}
               className="destination-card relative flex-shrink-0 overflow-hidden group cursor-pointer"
               style={{ height: heights[i % 6], width: widths[i % 6] }}
               onClick={() => setSelectedDest(dest.key)}
@@ -105,17 +107,26 @@ export default function HorizontalGallery({ destinations }: { destinations: Dest
                   setSelectedDest(dest.key);
                 }}
               >
-                Scopri &rarr;
+                {t('dest_scopri')}
               </button>
             </div>
           ))}
 
           <div className="flex-shrink-0 w-[30vw] flex flex-col justify-center pl-12 lg:pl-16">
             <p className="font-[Cormorant_Garamond] italic text-[clamp(2rem,4vw,3rem)] text-navy leading-[1.1] mb-8">
-              Ogni giorno un&apos;avventura diversa
+              {t('gallery_title')}
             </p>
-            <a href="https://wa.me/393880496719?text=Ciao%2C%20vorrei%20informazioni%20sulle%20destinazioni" target="_blank" rel="noopener noreferrer" className="text-[13px] font-[Jost] font-semibold tracking-[0.1em] uppercase text-sky hover:text-navy transition-colors">
-              Contattaci per info &rarr;
+            <a 
+              href={`https://wa.me/393880496719?text=${encodeURIComponent(
+                lang === 'it' 
+                  ? "Ciao, vorrei informazioni sulle destinazioni"
+                  : "Hi, I'd like information about destinations"
+              )}`} 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="text-[13px] font-[Jost] font-semibold tracking-[0.1em] uppercase text-sky hover:text-navy transition-colors"
+            >
+              {t('gallery_cta')}
             </a>
           </div>
         </div>

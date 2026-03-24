@@ -110,3 +110,61 @@ h1, h2, h3, h4, h5, h6 {
   }
   .grain-overlay { display: none; }
 }
+
+/* ═══ Booking Calendar DayPicker Styles ═══ */
+.rdp-custom {
+  --rdp-accent-color: #0EA5E9;
+  --rdp-background-color: rgba(14,165,233,0.06);
+  margin: 0 auto;
+}
+.rdp-custom .rdp-day_selected {
+  background-color: #0EA5E9 !important;
+  border-radius: 0 !important;
+}
+.rdp-custom .rdp-day:hover:not(.rdp-day_disabled) {
+  background-color: rgba(14,165,233,0.1) !important;
+  border-radius: 0 !important;
+}
+.rdp-custom .rdp-button:focus-visible {
+  outline: 2px solid #0EA5E9;
+  outline-offset: 2px;
+}
+.rdp-custom .rdp-caption_label {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 20px !important;
+  font-weight: 300;
+  color: #0A1628;
+}
+.rdp-custom .rdp-head_cell {
+  font-family: 'Jost', sans-serif;
+  font-size: 11px !important;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(10,22,40,0.4);
+}
+.rdp-custom .rdp-day {
+  font-family: 'Jost', sans-serif;
+  font-size: 14px;
+  border-radius: 0 !important;
+}
+.rdp-custom .rdp-nav_button {
+  color: #0EA5E9 !important;
+}
+
+/* ═══ Booking Calendar Mobile Responsive ═══ */
+@media (max-width: 480px) {
+  .rdp-custom { width: 100% }
+  .rdp-custom .rdp-day { 
+    width: 36px !important; 
+    height: 36px !important; 
+  }
+  .guests-grid { 
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .type-grid { 
+    grid-template-columns: 1fr;
+  }
+  .booking-card { padding: 20px 16px }
+}

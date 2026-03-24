@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.cannigionexperience.com" }],
+      "destination": "https://cannigionexperience.com/:path*",
+      "permanent": true
+    }
+  ]
+}

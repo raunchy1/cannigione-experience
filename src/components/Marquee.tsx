@@ -1,11 +1,12 @@
 "use client";
 
 import { motion } from "framer-motion";
-
-const text =
-  "CLUBMAN 30 \u00B7 2 x 300 HP \u00B7 40+ NODI \u00B7 ANNO 2026 \u00B7 BAGNO A BORDO \u00B7 ESCLUSIVA \u00B7 DA \u20AC700 \u00B7 ARCIPELAGO DI LA MADDALENA \u00B7 COSTA SMERALDA \u00B7 ";
+import { useLanguage } from "@/lib/LanguageContext";
 
 export default function Marquee() {
+  const { t } = useLanguage();
+  const text = t('marquee');
+
   return (
     <div className="overflow-hidden bg-navy" style={{ height: 70 }}>
       <motion.div
