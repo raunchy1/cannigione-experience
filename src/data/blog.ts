@@ -5,7 +5,7 @@ export const blogPosts = [
     slug: "calette-piu-belle-arcipelago-la-maddalena",
     date: "2026-03-01",
     readTime: 5,
-    image: "https://images.unsplash.com/photo-1601000938259-4dce8e16b1c9?w=1200&q=85",
+    image: "/images/1.jpg",
     // Sardinia turquoise water aerial
     it: {
       category: "DESTINAZIONI",
@@ -88,7 +88,7 @@ Mit Cannigionexperience startet ihr vom Pontile Albatros in Cannigione und seid 
     slug: "budelli-spiaggia-rosa-come-visitare",
     date: "2026-03-08",
     readTime: 4,
-    image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=85",
+    image: "/images/2.jpg",
     // Pink/warm sand beach aerial
     it: {
       category: "DESTINAZIONI",
@@ -157,7 +157,7 @@ Unser Skipper Natale bringt euch unter Einhaltung der Umweltvorschriften nach Bu
     slug: "cosa-fare-cannigione-sardegna-guida",
     date: "2026-03-15",
     readTime: 6,
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&q=85",
+    image: "/images/3.jpg",
     // Mediterranean harbor village
     it: {
       category: "GUIDA LOCALE",
@@ -250,7 +250,7 @@ Mit Cannigionexperience könnt ihr das gesamte Boot exklusiv mieten — keine an
     slug: "skipper-natale-cannigionexperience",
     date: "2026-03-20",
     readTime: 3,
-    image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1200&q=85",
+    image: "/images/4.jpg",
     // Boat on sea, skipper perspective
     it: {
       category: "IL NOSTRO TEAM",
@@ -317,7 +317,7 @@ Mit Natale zu segeln ist nicht nur ein Ausflug — es ist ein Erlebnis, das ihr 
     slug: "noleggio-barca-cannigione-la-maddalena",
     date: "2026-03-25",
     readTime: 5,
-    image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&q=85",
+    image: "/images/5.jpeg",
     // Aerial coastline cliffs sea
     it: {
       category: "CONSIGLI PRATICI",
@@ -398,7 +398,7 @@ Ab €700 für das gesamte Boot — unabhängig von der Personenzahl.
     slug: "quando-visitare-la-maddalena-mese-per-mese",
     date: "2026-04-01",
     readTime: 4,
-    image: "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1200&q=85",
+    image: "/images/6.jpg",
     // Sunset over sea golden hour
     it: {
       category: "CONSIGLI PRATICI",
