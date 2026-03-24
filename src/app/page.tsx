@@ -532,7 +532,7 @@ export default function HomePage() {
               <h3 className="font-[Cormorant_Garamond] italic text-[30px] sm:text-[36px] text-navy mb-6">{t('pricing_card2_title')}</h3>
               <div className="mb-2">
                 <p className="text-[11px] sm:text-[12px] font-[Jost] text-[#888]">{t('pricing_from')}</p>
-                <p className="font-[Cormorant_Garamond] text-[56px] sm:text-[72px] text-sky font-light leading-none">&euro;900</p>
+                <p className="font-[Cormorant_Garamond] text-[56px] sm:text-[72px] text-sky font-light leading-none">&euro;700</p>
                 <p className="text-[12px] sm:text-[13px] font-[Jost] text-[#888]">{t('pricing_per')}</p>
               </div>
               <p className="text-[11px] sm:text-[12px] font-[Jost] text-sky mb-6">{t('pricing_includes_skipper')}</p>
